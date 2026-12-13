@@ -19,7 +19,7 @@ description = ""
 authors = []
 requires-python = ">=3.12"
 dependencies = [
-    "django==5.2.19",
+    "django==5.2.20",
     "psycopg2-binary==2.9.12",
     "djangorestframework==3.18.3",
     "python-dotenv==1.2.4",
